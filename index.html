@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Hydration Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2 class="logo">HealthFlow</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Dashboard</a></li>
+                    <li><a href="#">Hydration Log</a></li>
+                    <li><a href="#">Health Tips</a></li>
+                    <li><a href="#">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1 id="greeting">Welcome to your health hub</h1>
+                <p>Stay hydrated, stay healthy!</p>
+            </header>
+
+            <section class="stats-container">
+                <div class="card">
+                    <h3>Water Target</h3>
+                    <p class="stat"><span id="current-water">0</span> / 2000 ml</p>
+                    <div class="progress-bg">
+                        <div id="progress-bar" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Status</h3>
+                    <p id="health-status" class="status-msg">Needs more water!</p>
+                </div>
+            </section>
+
+            <section class="action-section">
+                <h3>Track Hydration</h3>
+                <div class="buttons">
+                    <button class="add-btn" onclick="addWater(250)">+ 250ml Glass</button>
+                    <button class="add-btn" onclick="addWater(500)">+ 500ml Bottle</button>
+                    <button id="reset-btn">Reset Day</button>
+                </div>
+                <ul id="log-list">
+                    </ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
